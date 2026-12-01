@@ -18,6 +18,20 @@
   },
   {
    "rank": 2,
+   "team": "LES BAGAUDES C",
+   "pts": 13,
+   "played": 6,
+   "won": 3,
+   "drawn": 1,
+   "lost": 2,
+   "forfeits": 0,
+   "penalties": 0,
+   "gf": 20,
+   "ga": 29,
+   "diff": -9
+  },
+  {
+   "rank": 3,
    "team": "RC SAMBA",
    "pts": 12,
    "played": 4,
@@ -31,7 +45,7 @@
    "diff": 24
   },
   {
-   "rank": 3,
+   "rank": 4,
    "team": "WALLEBAY VILLA F.C",
    "pts": 10,
    "played": 5,
@@ -43,20 +57,6 @@
    "gf": 27,
    "ga": 15,
    "diff": 12
-  },
-  {
-   "rank": 4,
-   "team": "LES BAGAUDES C",
-   "pts": 10,
-   "played": 5,
-   "won": 2,
-   "drawn": 1,
-   "lost": 2,
-   "forfeits": 0,
-   "penalties": 0,
-   "gf": 16,
-   "ga": 26,
-   "diff": -10
   },
   {
    "rank": 5,
@@ -88,6 +88,20 @@
   },
   {
    "rank": 7,
+   "team": "P12",
+   "pts": 8,
+   "played": 6,
+   "won": 1,
+   "drawn": 0,
+   "lost": 5,
+   "forfeits": 0,
+   "penalties": 0,
+   "gf": 12,
+   "ga": 40,
+   "diff": -27
+  },
+  {
+   "rank": 8,
    "team": "Espérance Breizhilienne",
    "pts": 7,
    "played": 5,
@@ -99,20 +113,6 @@
    "gf": 15,
    "ga": 21,
    "diff": -6
-  },
-  {
-   "rank": 8,
-   "team": "P12",
-   "pts": 7,
-   "played": 5,
-   "won": 1,
-   "drawn": 0,
-   "lost": 4,
-   "forfeits": 0,
-   "penalties": 0,
-   "gf": 9,
-   "ga": 36,
-   "diff": -26
   }
  ],
  "rounds": [
@@ -710,5 +710,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-01T16:00+01:00"
+ "updated_at": "2026-12-01T20:00+01:00"
 }
