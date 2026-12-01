@@ -396,9 +396,12 @@
      "date": "2026-11-30",
      "home": "P12",
      "away": "LES BAGAUDES C",
-     "status": "scheduled",
-     "time": "20:45",
-     "venue": "Stade Auguste Marin - St Maur des Fossés(94)"
+     "status": "played",
+     "time": null,
+     "venue": "",
+     "score_home": 3,
+     "score_away": 4,
+     "penalty": false
     }
    ]
   },
@@ -707,5 +710,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-01T12:00+01:00"
+ "updated_at": "2026-12-01T16:00+01:00"
 }
