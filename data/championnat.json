@@ -5,16 +5,16 @@
   {
    "rank": 1,
    "team": "FONTENAY FOOTBALL TEAM C",
-   "pts": 13,
-   "played": 5,
-   "won": 4,
+   "pts": 16,
+   "played": 6,
+   "won": 5,
    "drawn": 0,
    "lost": 1,
    "forfeits": 0,
    "penalties": 0,
-   "gf": 33,
-   "ga": 10,
-   "diff": 22
+   "gf": 38,
+   "ga": 12,
+   "diff": 25
   },
   {
    "rank": 2,
@@ -32,6 +32,20 @@
   },
   {
    "rank": 3,
+   "team": "WALLEBAY VILLA F.C",
+   "pts": 10,
+   "played": 5,
+   "won": 3,
+   "drawn": 0,
+   "lost": 1,
+   "forfeits": 1,
+   "penalties": 0,
+   "gf": 27,
+   "ga": 15,
+   "diff": 12
+  },
+  {
+   "rank": 4,
    "team": "LES BAGAUDES C",
    "pts": 10,
    "played": 5,
@@ -45,21 +59,21 @@
    "diff": -10
   },
   {
-   "rank": 4,
+   "rank": 5,
    "team": "HIGH FIVE",
-   "pts": 8,
-   "played": 4,
+   "pts": 9,
+   "played": 5,
    "won": 2,
    "drawn": 0,
-   "lost": 2,
+   "lost": 3,
    "forfeits": 0,
    "penalties": 0,
-   "gf": 11,
-   "ga": 12,
-   "diff": -1
+   "gf": 12,
+   "ga": 18,
+   "diff": -6
   },
   {
-   "rank": 5,
+   "rank": 6,
    "team": "LES BARONS B",
    "pts": 8,
    "played": 5,
@@ -73,21 +87,21 @@
    "diff": -13
   },
   {
-   "rank": 6,
-   "team": "WALLEBAY VILLA F.C",
+   "rank": 7,
+   "team": "Espérance Breizhilienne",
    "pts": 7,
-   "played": 4,
-   "won": 2,
+   "played": 5,
+   "won": 1,
    "drawn": 0,
-   "lost": 1,
-   "forfeits": 1,
+   "lost": 4,
+   "forfeits": 0,
    "penalties": 0,
-   "gf": 21,
-   "ga": 14,
-   "diff": 7
+   "gf": 15,
+   "ga": 21,
+   "diff": -6
   },
   {
-   "rank": 7,
+   "rank": 8,
    "team": "P12",
    "pts": 7,
    "played": 5,
@@ -99,20 +113,6 @@
    "gf": 9,
    "ga": 36,
    "diff": -26
-  },
-  {
-   "rank": 8,
-   "team": "Espérance Breizhilienne",
-   "pts": 6,
-   "played": 4,
-   "won": 1,
-   "drawn": 0,
-   "lost": 3,
-   "forfeits": 0,
-   "penalties": 0,
-   "gf": 13,
-   "ga": 16,
-   "diff": -3
   }
  ],
  "rounds": [
@@ -366,17 +366,23 @@
      "date": "2026-11-30",
      "home": "Espérance Breizhilienne",
      "away": "FONTENAY FOOTBALL TEAM C",
-     "status": "scheduled",
-     "time": "20:00",
-     "venue": "Stade du Panorama - Fontenay Aux Roses (92)"
+     "status": "played",
+     "time": null,
+     "venue": "",
+     "score_home": 2,
+     "score_away": 5,
+     "penalty": false
     },
     {
      "date": "2026-11-30",
      "home": "WALLEBAY VILLA F.C",
      "away": "HIGH FIVE",
-     "status": "scheduled",
-     "time": "21:00",
-     "venue": "Porte de Choisy F7"
+     "status": "played",
+     "time": null,
+     "venue": "",
+     "score_home": 6,
+     "score_away": 1,
+     "penalty": false
     },
     {
      "date": "2026-11-30",
@@ -701,5 +707,5 @@
    ]
   }
  ],
- "updated_at": "2026-11-26T12:00+01:00"
+ "updated_at": "2026-12-01T12:00+01:00"
 }
