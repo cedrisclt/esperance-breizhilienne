@@ -18,6 +18,20 @@
   },
   {
    "rank": 2,
+   "team": "RC SAMBA",
+   "pts": 15,
+   "played": 5,
+   "won": 5,
+   "drawn": 0,
+   "lost": 0,
+   "forfeits": 0,
+   "penalties": 0,
+   "gf": 43,
+   "ga": 9,
+   "diff": 34
+  },
+  {
+   "rank": 3,
    "team": "LES BAGAUDES C",
    "pts": 13,
    "played": 6,
@@ -29,20 +43,6 @@
    "gf": 20,
    "ga": 29,
    "diff": -9
-  },
-  {
-   "rank": 3,
-   "team": "RC SAMBA",
-   "pts": 12,
-   "played": 4,
-   "won": 4,
-   "drawn": 0,
-   "lost": 0,
-   "forfeits": 0,
-   "penalties": 0,
-   "gf": 33,
-   "ga": 9,
-   "diff": 24
   },
   {
    "rank": 4,
@@ -75,16 +75,16 @@
   {
    "rank": 6,
    "team": "LES BARONS B",
-   "pts": 8,
-   "played": 5,
+   "pts": 9,
+   "played": 6,
    "won": 1,
    "drawn": 1,
-   "lost": 3,
+   "lost": 4,
    "forfeits": 0,
    "penalties": 0,
    "gf": 15,
-   "ga": 28,
-   "diff": -13
+   "ga": 38,
+   "diff": -23
   },
   {
    "rank": 7,
@@ -388,9 +388,12 @@
      "date": "2026-11-30",
      "home": "RC SAMBA",
      "away": "LES BARONS B",
-     "status": "scheduled",
-     "time": "21:05",
-     "venue": "Choisy n°4 A"
+     "status": "played",
+     "time": null,
+     "venue": "",
+     "score_home": 10,
+     "score_away": 0,
+     "penalty": false
     },
     {
      "date": "2026-11-30",
@@ -414,7 +417,7 @@
      "home": "FONTENAY FOOTBALL TEAM C",
      "away": "HIGH FIVE",
      "status": "scheduled",
-     "time": "21:00",
+     "time": "21:15",
      "venue": "Stade du Panorama - Fontenay Aux Roses (92)"
     },
     {
@@ -452,7 +455,7 @@
      "home": "RC SAMBA",
      "away": "FONTENAY FOOTBALL TEAM C",
      "status": "scheduled",
-     "time": "20:00",
+     "time": "20:15",
      "venue": "Stade du Panorama - Fontenay Aux Roses (92)"
     },
     {
@@ -490,7 +493,7 @@
      "home": "FONTENAY FOOTBALL TEAM C",
      "away": "LES BAGAUDES C",
      "status": "scheduled",
-     "time": "21:00",
+     "time": "21:15",
      "venue": "Stade du Panorama - Fontenay Aux Roses (92)"
     },
     {
@@ -528,7 +531,7 @@
      "home": "P12",
      "away": "FONTENAY FOOTBALL TEAM C",
      "status": "scheduled",
-     "time": "21:00",
+     "time": "21:15",
      "venue": "Stade du Panorama - Fontenay Aux Roses (92)"
     },
     {
@@ -566,7 +569,7 @@
      "home": "FONTENAY FOOTBALL TEAM C",
      "away": "LES BARONS B",
      "status": "scheduled",
-     "time": "20:00",
+     "time": "20:15",
      "venue": "Stade du Panorama - Fontenay Aux Roses (92)"
     },
     {
@@ -604,7 +607,7 @@
      "home": "WALLEBAY VILLA F.C",
      "away": "FONTENAY FOOTBALL TEAM C",
      "status": "scheduled",
-     "time": "21:00",
+     "time": "21:15",
      "venue": "Stade du Panorama - Fontenay Aux Roses (92)"
     },
     {
@@ -642,7 +645,7 @@
      "home": "FONTENAY FOOTBALL TEAM C",
      "away": "Espérance Breizhilienne",
      "status": "scheduled",
-     "time": "20:00",
+     "time": "20:15",
      "venue": "Stade du Panorama - Fontenay Aux Roses (92)"
     },
     {
@@ -680,7 +683,7 @@
      "home": "HIGH FIVE",
      "away": "FONTENAY FOOTBALL TEAM C",
      "status": "scheduled",
-     "time": "21:00",
+     "time": "21:15",
      "venue": "Stade du Panorama - Fontenay Aux Roses (92)"
     },
     {
@@ -710,5 +713,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-01T20:00+01:00"
+ "updated_at": "2026-12-03T00:00+01:00"
 }
