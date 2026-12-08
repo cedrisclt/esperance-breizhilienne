@@ -424,9 +424,12 @@
      "date": "2026-12-07",
      "home": "Espérance Breizhilienne",
      "away": "RC SAMBA",
-     "status": "scheduled",
-     "time": "20:00",
-     "venue": "Ile de Puteaux n°2A - PUTEAUX"
+     "status": "played",
+     "time": null,
+     "venue": "",
+     "score_home": 4,
+     "score_away": 5,
+     "penalty": false
     },
     {
      "date": "2026-12-07",
@@ -440,9 +443,12 @@
      "date": "2026-12-07",
      "home": "LES BARONS B",
      "away": "P12",
-     "status": "scheduled",
-     "time": "20:00",
-     "venue": "Porte Dauphine F7"
+     "status": "played",
+     "time": null,
+     "venue": "",
+     "score_home": 7,
+     "score_away": 3,
+     "penalty": false
     }
    ]
   },
@@ -713,5 +719,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-08T12:01+01:00"
+ "updated_at": "2026-12-08T20:03+01:00"
 }
