@@ -435,9 +435,12 @@
      "date": "2026-12-07",
      "home": "LES BAGAUDES C",
      "away": "WALLEBAY VILLA F.C",
-     "status": "scheduled",
-     "time": "20:45",
-     "venue": "Stade Auguste Marin - St Maur des Fossés(94)"
+     "status": "played",
+     "time": null,
+     "venue": "",
+     "score_home": 6,
+     "score_away": 2,
+     "penalty": false
     },
     {
      "date": "2026-12-07",
@@ -719,5 +722,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-08T20:03+01:00"
+ "updated_at": "2026-12-09T00:00+01:00"
 }
