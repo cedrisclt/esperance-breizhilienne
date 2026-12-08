@@ -5,16 +5,16 @@
   {
    "rank": 1,
    "team": "FONTENAY FOOTBALL TEAM C",
-   "pts": 16,
-   "played": 6,
-   "won": 5,
+   "pts": 19,
+   "played": 7,
+   "won": 6,
    "drawn": 0,
    "lost": 1,
    "forfeits": 0,
    "penalties": 0,
-   "gf": 38,
+   "gf": 43,
    "ga": 12,
-   "diff": 25
+   "diff": 30
   },
   {
    "rank": 2,
@@ -62,15 +62,15 @@
    "rank": 5,
    "team": "HIGH FIVE",
    "pts": 9,
-   "played": 5,
+   "played": 6,
    "won": 2,
    "drawn": 0,
    "lost": 3,
-   "forfeits": 0,
+   "forfeits": 1,
    "penalties": 0,
    "gf": 12,
-   "ga": 18,
-   "diff": -6
+   "ga": 23,
+   "diff": -11
   },
   {
    "rank": 6,
@@ -417,8 +417,8 @@
      "home": "FONTENAY FOOTBALL TEAM C",
      "away": "HIGH FIVE",
      "status": "scheduled",
-     "time": "21:15",
-     "venue": "Stade du Panorama - Fontenay Aux Roses (92)"
+     "time": null,
+     "venue": "5 - 0F"
     },
     {
      "date": "2026-12-07",
@@ -713,5 +713,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-03T00:00+01:00"
+ "updated_at": "2026-12-08T12:01+01:00"
 }
