@@ -19,47 +19,61 @@
   {
    "rank": 2,
    "team": "RC SAMBA",
-   "pts": 15,
-   "played": 5,
-   "won": 5,
+   "pts": 18,
+   "played": 6,
+   "won": 6,
    "drawn": 0,
    "lost": 0,
    "forfeits": 0,
    "penalties": 0,
-   "gf": 43,
-   "ga": 9,
-   "diff": 34
+   "gf": 48,
+   "ga": 13,
+   "diff": 35
   },
   {
    "rank": 3,
    "team": "LES BAGAUDES C",
-   "pts": 13,
-   "played": 6,
-   "won": 3,
+   "pts": 16,
+   "played": 7,
+   "won": 4,
    "drawn": 1,
    "lost": 2,
    "forfeits": 0,
    "penalties": 0,
-   "gf": 20,
-   "ga": 29,
-   "diff": -9
+   "gf": 26,
+   "ga": 31,
+   "diff": -5
   },
   {
    "rank": 4,
-   "team": "WALLEBAY VILLA F.C",
-   "pts": 10,
-   "played": 5,
-   "won": 3,
-   "drawn": 0,
-   "lost": 1,
-   "forfeits": 1,
+   "team": "LES BARONS B",
+   "pts": 12,
+   "played": 7,
+   "won": 2,
+   "drawn": 1,
+   "lost": 4,
+   "forfeits": 0,
    "penalties": 0,
-   "gf": 27,
-   "ga": 15,
-   "diff": 12
+   "gf": 22,
+   "ga": 41,
+   "diff": -19
   },
   {
    "rank": 5,
+   "team": "WALLEBAY VILLA F.C",
+   "pts": 11,
+   "played": 6,
+   "won": 3,
+   "drawn": 0,
+   "lost": 2,
+   "forfeits": 1,
+   "penalties": 0,
+   "gf": 29,
+   "ga": 21,
+   "diff": 8
+  },
+  {
+   "rank": 6,
    "team": "HIGH FIVE",
    "pts": 9,
    "played": 6,
@@ -73,22 +87,22 @@
    "diff": -11
   },
   {
-   "rank": 6,
-   "team": "LES BARONS B",
+   "rank": 7,
+   "team": "P12",
    "pts": 9,
-   "played": 6,
+   "played": 7,
    "won": 1,
-   "drawn": 1,
-   "lost": 4,
+   "drawn": 0,
+   "lost": 6,
    "forfeits": 0,
    "penalties": 0,
    "gf": 15,
-   "ga": 38,
-   "diff": -23
+   "ga": 47,
+   "diff": -31
   },
   {
-   "rank": 7,
-   "team": "P12",
+   "rank": 8,
+   "team": "Espérance Breizhilienne",
    "pts": 8,
    "played": 6,
    "won": 1,
@@ -96,23 +110,9 @@
    "lost": 5,
    "forfeits": 0,
    "penalties": 0,
-   "gf": 12,
-   "ga": 40,
-   "diff": -27
-  },
-  {
-   "rank": 8,
-   "team": "Espérance Breizhilienne",
-   "pts": 7,
-   "played": 5,
-   "won": 1,
-   "drawn": 0,
-   "lost": 4,
-   "forfeits": 0,
-   "penalties": 0,
-   "gf": 15,
-   "ga": 21,
-   "diff": -6
+   "gf": 19,
+   "ga": 26,
+   "diff": -7
   }
  ],
  "rounds": [
@@ -722,5 +722,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-09T00:00+01:00"
+ "updated_at": "2026-12-09T12:02+01:00"
 }
