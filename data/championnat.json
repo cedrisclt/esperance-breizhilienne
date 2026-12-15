@@ -46,6 +46,34 @@
   },
   {
    "rank": 4,
+   "team": "LES BARONS B",
+   "pts": 15,
+   "played": 8,
+   "won": 3,
+   "drawn": 1,
+   "lost": 4,
+   "forfeits": 0,
+   "penalties": 0,
+   "gf": 27,
+   "ga": 44,
+   "diff": -17
+  },
+  {
+   "rank": 5,
+   "team": "WALLEBAY VILLA F.C",
+   "pts": 12,
+   "played": 7,
+   "won": 3,
+   "drawn": 0,
+   "lost": 3,
+   "forfeits": 1,
+   "penalties": 0,
+   "gf": 32,
+   "ga": 26,
+   "diff": 6
+  },
+  {
+   "rank": 6,
    "team": "HIGH FIVE",
    "pts": 12,
    "played": 7,
@@ -59,21 +87,7 @@
    "diff": -6
   },
   {
-   "rank": 5,
-   "team": "LES BARONS B",
-   "pts": 12,
-   "played": 7,
-   "won": 2,
-   "drawn": 1,
-   "lost": 4,
-   "forfeits": 0,
-   "penalties": 0,
-   "gf": 22,
-   "ga": 41,
-   "diff": -19
-  },
-  {
-   "rank": 6,
+   "rank": 7,
    "team": "P12",
    "pts": 12,
    "played": 8,
@@ -85,20 +99,6 @@
    "gf": 21,
    "ga": 50,
    "diff": -28
-  },
-  {
-   "rank": 7,
-   "team": "WALLEBAY VILLA F.C",
-   "pts": 11,
-   "played": 6,
-   "won": 3,
-   "drawn": 0,
-   "lost": 2,
-   "forfeits": 1,
-   "penalties": 0,
-   "gf": 29,
-   "ga": 21,
-   "diff": 8
   },
   {
    "rank": 8,
@@ -496,9 +496,12 @@
      "date": "2026-12-14",
      "home": "LES BARONS B",
      "away": "WALLEBAY VILLA F.C",
-     "status": "scheduled",
-     "time": "19:30",
-     "venue": "Parc du Tremblay n°8A"
+     "status": "played",
+     "time": null,
+     "venue": "",
+     "score_home": 5,
+     "score_away": 3,
+     "penalty": false
     }
    ]
   },
@@ -731,5 +734,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-15T12:03+01:00"
+ "updated_at": "2026-12-15T16:07+01:00"
 }
