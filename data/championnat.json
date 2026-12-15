@@ -5,6 +5,20 @@
   {
    "rank": 1,
    "team": "FONTENAY FOOTBALL TEAM C",
+   "pts": 22,
+   "played": 8,
+   "won": 7,
+   "drawn": 0,
+   "lost": 1,
+   "forfeits": 0,
+   "penalties": 0,
+   "gf": 49,
+   "ga": 15,
+   "diff": 33
+  },
+  {
+   "rank": 2,
+   "team": "RC SAMBA",
    "pts": 19,
    "played": 7,
    "won": 6,
@@ -12,40 +26,40 @@
    "lost": 1,
    "forfeits": 0,
    "penalties": 0,
-   "gf": 43,
-   "ga": 12,
-   "diff": 30
-  },
-  {
-   "rank": 2,
-   "team": "RC SAMBA",
-   "pts": 18,
-   "played": 6,
-   "won": 6,
-   "drawn": 0,
-   "lost": 0,
-   "forfeits": 0,
-   "penalties": 0,
-   "gf": 48,
-   "ga": 13,
-   "diff": 35
+   "gf": 51,
+   "ga": 19,
+   "diff": 32
   },
   {
    "rank": 3,
    "team": "LES BAGAUDES C",
-   "pts": 16,
-   "played": 7,
+   "pts": 17,
+   "played": 8,
    "won": 4,
    "drawn": 1,
-   "lost": 2,
+   "lost": 3,
    "forfeits": 0,
    "penalties": 0,
-   "gf": 26,
-   "ga": 31,
-   "diff": -5
+   "gf": 29,
+   "ga": 39,
+   "diff": -10
   },
   {
    "rank": 4,
+   "team": "HIGH FIVE",
+   "pts": 12,
+   "played": 7,
+   "won": 3,
+   "drawn": 0,
+   "lost": 3,
+   "forfeits": 1,
+   "penalties": 0,
+   "gf": 20,
+   "ga": 26,
+   "diff": -6
+  },
+  {
+   "rank": 5,
    "team": "LES BARONS B",
    "pts": 12,
    "played": 7,
@@ -59,7 +73,21 @@
    "diff": -19
   },
   {
-   "rank": 5,
+   "rank": 6,
+   "team": "P12",
+   "pts": 12,
+   "played": 8,
+   "won": 2,
+   "drawn": 0,
+   "lost": 6,
+   "forfeits": 0,
+   "penalties": 0,
+   "gf": 21,
+   "ga": 50,
+   "diff": -28
+  },
+  {
+   "rank": 7,
    "team": "WALLEBAY VILLA F.C",
    "pts": 11,
    "played": 6,
@@ -73,22 +101,8 @@
    "diff": 8
   },
   {
-   "rank": 6,
-   "team": "HIGH FIVE",
-   "pts": 9,
-   "played": 6,
-   "won": 2,
-   "drawn": 0,
-   "lost": 3,
-   "forfeits": 1,
-   "penalties": 0,
-   "gf": 12,
-   "ga": 23,
-   "diff": -11
-  },
-  {
-   "rank": 7,
-   "team": "P12",
+   "rank": 8,
+   "team": "Espérance Breizhilienne",
    "pts": 9,
    "played": 7,
    "won": 1,
@@ -96,23 +110,9 @@
    "lost": 6,
    "forfeits": 0,
    "penalties": 0,
-   "gf": 15,
-   "ga": 47,
-   "diff": -31
-  },
-  {
-   "rank": 8,
-   "team": "Espérance Breizhilienne",
-   "pts": 8,
-   "played": 6,
-   "won": 1,
-   "drawn": 0,
-   "lost": 5,
-   "forfeits": 0,
-   "penalties": 0,
-   "gf": 19,
-   "ga": 26,
-   "diff": -7
+   "gf": 22,
+   "ga": 32,
+   "diff": -10
   }
  ],
  "rounds": [
@@ -463,25 +463,34 @@
      "date": "2026-12-14",
      "home": "RC SAMBA",
      "away": "FONTENAY FOOTBALL TEAM C",
-     "status": "scheduled",
-     "time": "20:15",
-     "venue": "Stade du Panorama - Fontenay Aux Roses (92)"
+     "status": "played",
+     "time": null,
+     "venue": "",
+     "score_home": 3,
+     "score_away": 6,
+     "penalty": false
     },
     {
      "date": "2026-12-14",
      "home": "LES BAGAUDES C",
      "away": "HIGH FIVE",
-     "status": "scheduled",
-     "time": "20:45",
-     "venue": "Stade Auguste Marin - St Maur des Fossés(94)"
+     "status": "played",
+     "time": null,
+     "venue": "",
+     "score_home": 3,
+     "score_away": 8,
+     "penalty": false
     },
     {
      "date": "2026-12-14",
      "home": "Espérance Breizhilienne",
      "away": "P12",
-     "status": "scheduled",
-     "time": "19:45",
-     "venue": "Choisy n°23 A"
+     "status": "played",
+     "time": null,
+     "venue": "",
+     "score_home": 3,
+     "score_away": 6,
+     "penalty": false
     },
     {
      "date": "2026-12-14",
@@ -722,5 +731,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-09T12:02+01:00"
+ "updated_at": "2026-12-15T12:03+01:00"
 }
